@@ -1,5 +1,6 @@
 # Unity Color Transition Effect
 ![example](https://user-images.githubusercontent.com/22029050/212966632-33c9fa69-45f9-4bd0-8729-53c35fb88398.gif)
+
 This small script changes the color of an object's material in a looping manner. I've seen several youtube tutorials that don't implement this feature well so I wanted to create a script that's more performant and easy to drop into a project. You can use as many colors as you want for the effect and can stop and start the effect as needed. 
 
 **Please note that this will affect the material asset.** If you want to have your asset return to its original color after the effect stops please cache the result and set the material color to that after calling the "StopEffect" method.
